@@ -18,10 +18,6 @@ A browser-based notes app that lets you create, edit, and delete notes — with 
 - JavaScript (Vanilla)
 - Web Storage API (localStorage) | built into all modern browsers
 
-## Demo
-
-🔗 [Live Demo](https://awaishussainsoomro.github.io/notesApp/)
-
 ## Getting Started
 
 No build tools or installation needed — this is a static frontend project.
